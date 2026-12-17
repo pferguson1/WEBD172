@@ -1,0 +1,23 @@
+{
+  "id": "webd172-week13",
+  "name": "WEBD172 Week 13 Environment",
+  "values": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000",
+      "enabled": true
+    },
+    {
+      "key": "courseId",
+      "value": "6b233e1946f23d7e48e8706c",
+      "enabled": true,
+      "type": "string"
+    },
+    {
+      "key": "courseTitle",
+      "value": "HTML and CSS",
+      "enabled": true,
+      "type": "string"
+    }
+  ]
+}

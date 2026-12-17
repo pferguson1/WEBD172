@@ -1,0 +1,123 @@
+{
+  "info": {
+    "name": "WEBD172 Week 13 AI Debugging Challenge",
+    "description": "API collection for testing all endpoints after bug fixes",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get All Courses",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/courses",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "courses"]
+        },
+        "description": "Bug #1 Fixed: Retrieve all courses (with await)"
+      },
+      "response": []
+    },
+    {
+      "name": "Get Course by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/courses/6b233e1946f23d7e48e8706c",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "courses", "6b233e1946f23d7e48e8706c"]
+        },
+        "description": "Bug #2 Fixed: Retrieve single course by ID (using findById)"
+      },
+      "response": []
+    },
+    {
+      "name": "Get Course by Title",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/course/HTML%20and%20CSS",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "course", "HTML and CSS"]
+        },
+        "description": "Bug #3 Fixed: Retrieve course by title parameter (corrected param name)"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Course - Valid",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\":\"Web Design Basics\",\"description\":\"Learn web design fundamentals\",\"units\":4}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/courses",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "courses"]
+        },
+        "description": "Bug #4 Fixed: Create course with valid units (1-6)"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Course - Invalid Units (Too High)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\":\"Advanced Web\",\"description\":\"Advanced web development\",\"units\":9}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/courses",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "courses"]
+        },
+        "description": "Bug #4 Fixed: Validation should reject units > 6"
+      },
+      "response": []
+    },
+    {
+      "name": "Root Endpoint",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": [""]
+        },
+        "description": "Test root endpoint"
+      },
+      "response": []
+    }
+  ]
+}
