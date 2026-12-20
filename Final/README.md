@@ -118,4 +118,4 @@ WEBD 172 Student-Phyllis Ferguson
 
 All task data still lives only in React state. Refreshing the browser resets the application.
 
-That limitation leads directly into Week 7, when React begins communicating with Express.
+
