@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "courseName": "Web Client Scripting",
+    "courseCode": "Web 172",
+    "instructor": { "name": "Professor Smith" }
+  },
+  {
+    "id": 2,
+    "courseName": "JavaScript for Web Development",
+    "courseCode": "Web 172",
+    "instructor": { "name": "Professor Rivera" }
+  },
+  {
+    "id": 3,
+    "courseName": "Responsive Web Design",
+    "courseCode": "Web 172",
+    "instructor": { "name": "Professor Lee" }
+  }
+]

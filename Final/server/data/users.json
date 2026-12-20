@@ -1,0 +1,27 @@
+[
+  {
+    "name": "John Doe",
+    "email": "john@example.com",
+    "password": "Password123!"
+  },
+  {
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "password": "Password456!"
+  },
+  {
+    "name": "Alex Johnson",
+    "email": "alex@example.com",
+    "password": "Password789!"
+  },
+  {
+    "name": "Maria Garcia",
+    "email": "maria@example.com",
+    "password": "Password000!"
+  },
+  {
+    "name": "Michael Brown",
+    "email": "michael@example.com",
+    "password": "Password111!"
+  }
+]
