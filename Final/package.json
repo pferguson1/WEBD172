@@ -19,7 +19,7 @@
     "react-dom": "^19.0.0",
     "vite": "^7.0.0"
   },
-  "description": "WEBD 172 - Homework 6: User Directory (React) via Completed React-only Task Manager example template.",
+  "description": "WEBD 172: User Directory (React) via Completed React-only Task Manager example template.",
   "main": "vite.config.js",
   "keywords": [],
   "author": "",
