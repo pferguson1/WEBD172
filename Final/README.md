@@ -1,6 +1,6 @@
-# WEBD 172 Week 6 User Directory
+# WEBD172 User Directory
 
-## Assignment Name
+## Assignment Final
 
 WEBD 172 - Homework 6: User Directory (React) via Completed React-only Task Manager example template.
 
